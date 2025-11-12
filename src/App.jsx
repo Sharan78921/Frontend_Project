@@ -19,7 +19,6 @@ function FormValidation() {
       setEmailError("");
     }
   };
-
   const handlePasswordChange = (e) => {
     setPassword(e.target.value);
     if (e.target.value.length < 6) {
